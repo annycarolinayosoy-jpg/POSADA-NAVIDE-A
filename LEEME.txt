@@ -1,0 +1,15 @@
+INVITACIÓN INTERACTIVA — POSADA NAVIDEÑA
+
+Vista previa local:
+1. Descomprime el ZIP.
+2. Abre index.html en Chrome, Edge o Safari.
+3. Pulsa «ENTRAR» para ver la animación.
+
+Para compartir por WhatsApp mediante un enlace:
+1. Entra a https://app.netlify.com/drop
+2. Arrastra la carpeta completa «posada_interactiva» (o su contenido) a la página.
+3. Netlify publicará el sitio y te dará una dirección web.
+4. Copia esa dirección y envíala por WhatsApp.
+
+La publicación en Netlify requiere que tú confirmes el despliegue desde tu navegador.
+La invitación conserva la imagen que compartiste; la pantalla inicial y el vuelo de los unicornios son animados.
